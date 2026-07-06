@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书薯条内容审核"
+  short_description: "依据薯条内容加热规范审查笔记图文并提供完整修改结果"
+  default_prompt: "使用 $review-xiaohongshu-shutiao 审核这篇小红书笔记，并给出修改建议和修改稿。"
